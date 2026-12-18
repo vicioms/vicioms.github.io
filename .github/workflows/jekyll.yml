@@ -37,9 +37,13 @@ jobs:
           JEKYLL_ENV: production
         run: bundle exec jekyll build --trace
 
-      - name: Verify annotator exists in build
+      - name: Verify site build
         run: |
-          test -f "_site/annotator/index.html" || (echo "::error::Missing _site/annotator/index.html" && exit 2)
+          test -f "_site/index.html" || (echo "::error::Missing _site/index.html" && exit 2)
+          test -f "_site/publications/index.html" || (echo "::error::Missing _site/publications/index.html" && exit 2)
+          # The PC Annotator is kept in the repo but deliberately not published for now
+          # (see "exclude" in _config.yml).
+          test ! -e "_site/annotator" || (echo "::error::annotator/ should not be published" && exit 2)
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

@@ -1,34 +1,55 @@
+# ----------------------------------------------------------------------------
+# Site settings
+# ----------------------------------------------------------------------------
 title: "Vincenzo Maria Schimmenti"
-description: "Personal site"
-
-# User site, so baseurl must be empty:
+description: >-
+  Physicist working on statistical physics, geometry and machine learning
+  for biological and complex systems.
 url: "https://vicioms.github.io"
 baseurl: ""
+lang: en
 
-# Minimal Mistakes via remote_theme
-remote_theme: "mmistakes/minimal-mistakes@4.27.3"
+author:
+  name: "Vincenzo Maria Schimmenti"
+  avatar: /assets/images/profile.jpeg
+  tagline: "Statistical physics · Geometry · Machine learning · Biophysics"
+  # Optional: shown under the name when filled in (e.g. "Postdoc, Some Institute")
+  affiliation: ""
+  github: "vicioms"
+  # Optional: the part after "user=" in your Google Scholar profile URL.
+  # The Scholar link only appears once this is filled in.
+  scholar_id: ""
+  # Optional: shown as a "mailto:" link when filled in.
+  email: ""
+  # Optional: ORCID iD, e.g. 0000-0000-0000-0000
+  orcid: ""
 
-# Required plugin for this theme
+# ----------------------------------------------------------------------------
+# Build settings
+# ----------------------------------------------------------------------------
+markdown: kramdown
+# No gem theme: the layouts and styles in this repo are self-contained.
+theme: null
+permalink: pretty
+
 plugins:
-  - jekyll-include-cache
-  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 include:
   - _pages
 
-# Nice defaults
-theme_skin: "dark"          # try: air, dark, plum, etc.
-search: false                # built-in Lunr search
-permalink: /:categories/:title/
+sass:
+  style: compressed
 
-author:
-  name: "Vincenzo Maria Schimmenti"
-  avatar: /assets/images/profile.jpeg   # optional
-  bio: "Computational Biophysics / Geometry / Machine Learning / Statistical Physics"
-  links:
-    - label: "Google Scholar"
-      url: "https://scholar.google.com/citations?user="
-    - label: "GitHub"
-      url: "https://github.com/vicioms"
-
-# Navigation is defined in _data/navigation.yml (next step)
+# NOTE: "annotator" is excluded on purpose: the PC Annotator is kept in the
+# repository but is not published for now. Remove it from this list to put
+# it back online at /annotator/.
+exclude:
+  - annotator
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - node_modules

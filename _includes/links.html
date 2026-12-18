@@ -1,0 +1,13 @@
+{%- assign a = site.author -%}
+{%- if a.email and a.email != "" %}
+<a href="mailto:{{ a.email }}">Email</a>
+{%- endif %}
+{%- if a.scholar_id and a.scholar_id != "" %}
+<a href="https://scholar.google.com/citations?user={{ a.scholar_id }}" rel="me noopener">Google Scholar</a>
+{%- endif %}
+{%- if a.orcid and a.orcid != "" %}
+<a href="https://orcid.org/{{ a.orcid }}" rel="me noopener">ORCID</a>
+{%- endif %}
+{%- if a.github and a.github != "" %}
+<a href="https://github.com/{{ a.github }}" rel="me noopener">GitHub</a>
+{%- endif %}

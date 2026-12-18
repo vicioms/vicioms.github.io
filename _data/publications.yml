@@ -1,0 +1,61 @@
+# Publications shown on the home page and on /publications/.
+#
+# Fields:
+#   title    (required)
+#   url      (required) link to the paper
+#   venue    journal or server, e.g. "Physical Review E"
+#   details  volume / article number, e.g. "108, L023102"
+#   year
+#   authors  optional, e.g. "A. Author, V. M. Schimmenti, B. Author"
+#            (your name is highlighted automatically)
+#   topic    short keyword tag
+#   pdf / code / arxiv  optional extra links
+
+preprints:
+  - title: "Apical extracellular matrix regulates fold morphogenesis in the Drosophila wing disc"
+    url: "https://www.biorxiv.org/content/10.1101/2025.09.06.674631v1.abstract"
+    venue: "bioRxiv"
+    year: 2025
+    topic: "Morphogenesis"
+
+  - title: "Collective Gene Expression Fluctuations Encode the Regulatory State of Cells"
+    url: "https://www.biorxiv.org/content/10.1101/2025.07.09.663203v1.abstract"
+    venue: "bioRxiv"
+    year: 2025
+    topic: "Gene regulation"
+
+articles:
+  - title: "Phase behavior of Cacio e Pepe sauce"
+    url: "https://pubs.aip.org/aip/pof/article/37/4/044122/3345324"
+    venue: "Physics of Fluids"
+    details: "37, 044122"
+    year: 2025
+    topic: "Soft matter"
+
+  - title: "Earthquakelike dynamics in ultrathin magnetic films"
+    url: "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.110.L020405"
+    venue: "Physical Review B"
+    details: "110, L020405"
+    year: 2024
+    topic: "Avalanches"
+
+  - title: "Assessing the predictive power of GPS-based ground deformation data for aftershock forecasting"
+    url: "https://pubs.geoscienceworld.org/ssa/srl/article-abstract/95/6/3243/645267"
+    venue: "Seismological Research Letters"
+    details: "95(6), 3243"
+    year: 2024
+    topic: "Seismology"
+
+  - title: "Darcy's law of yield stress fluids on a treelike network"
+    url: "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.108.L023102"
+    venue: "Physical Review E"
+    details: "108, L023102"
+    year: 2023
+    topic: "Disordered media"
+
+  - title: "Statistical properties of avalanches via the c-record process"
+    url: "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.104.064129"
+    venue: "Physical Review E"
+    details: "104, 064129"
+    year: 2021
+    topic: "Avalanches"

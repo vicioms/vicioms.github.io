@@ -1,7 +1,11 @@
+# Top navigation. The PC Annotator entry is intentionally removed while the
+# tool is offline (see "exclude" in _config.yml).
 main:
-  - title: "Home"
-    url: /
+  - title: "About"
+    url: /#about
+  - title: "Research"
+    url: /#research
   - title: "Publications"
     url: /publications/
-  - title: "PC Annotator"
-    url: /annotator/
+  - title: "Contact"
+    url: /#contact
