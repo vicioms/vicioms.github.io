@@ -9,15 +9,9 @@
 #   authors  optional, e.g. "A. Author, V. M. Schimmenti, B. Author"
 #            (your name is highlighted automatically)
 #   topic    short keyword tag
-#   pdf / code / arxiv  optional extra links
+#   pdf / code / arxiv / preprint  optional extra links
 
 preprints:
-  - title: "Apical extracellular matrix regulates fold morphogenesis in the Drosophila wing disc"
-    url: "https://www.biorxiv.org/content/10.1101/2025.09.06.674631v1.abstract"
-    venue: "bioRxiv"
-    year: 2025
-    topic: "Morphogenesis"
-
   - title: "Collective Gene Expression Fluctuations Encode the Regulatory State of Cells"
     url: "https://www.biorxiv.org/content/10.1101/2025.07.09.663203v1.abstract"
     venue: "bioRxiv"
@@ -25,6 +19,14 @@ preprints:
     topic: "Gene regulation"
 
 articles:
+  - title: "Apical extracellular matrix regulates fold morphogenesis in the Drosophila wing disc"
+    url: "https://doi.org/10.1016/j.cub.2026.10.034"
+    venue: "Current Biology"
+    details: "36(23)"
+    year: 2026
+    topic: "Morphogenesis"
+    preprint: "https://www.biorxiv.org/content/10.1101/2025.09.06.674631v1"
+
   - title: "Phase behavior of Cacio e Pepe sauce"
     url: "https://pubs.aip.org/aip/pof/article/37/4/044122/3345324"
     venue: "Physics of Fluids"

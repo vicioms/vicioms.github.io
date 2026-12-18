@@ -89,7 +89,7 @@ body_class: home
     </div>
     <ol class="pub-list">
       {%- for p in site.data.publications.preprints %}{% include publication.html pub=p %}{% endfor %}
-      {%- for p in site.data.publications.articles limit: 3 %}{% include publication.html pub=p %}{% endfor %}
+      {%- for p in site.data.publications.articles limit: 4 %}{% include publication.html pub=p %}{% endfor %}
     </ol>
   </div>
 </section>
