@@ -1,0 +1,105 @@
+---
+layout: default
+title: Home
+body_class: home
+---
+{%- assign a = site.author -%}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Physicist &middot; Researcher</p>
+      <h1 class="hero-name">{{ a.name }}</h1>
+      {%- if a.affiliation and a.affiliation != "" %}
+      <p class="hero-affiliation">{{ a.affiliation }}</p>
+      {%- endif %}
+      <p class="hero-lead">
+        I study how collective behaviour emerges in living and disordered matter,
+        combining <em>statistical physics</em>, <em>geometry</em> and <em>machine learning</em>.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a class="btn" href="#research">Research</a>
+        {%- if a.github and a.github != "" %}
+        <a class="btn btn-ghost" href="https://github.com/{{ a.github }}" rel="me noopener">GitHub &rarr;</a>
+        {%- endif %}
+      </div>
+    </div>
+    <figure class="hero-visual" aria-hidden="true">
+      <canvas id="pointcloud"></canvas>
+      <figcaption>A folding epithelial sheet, as a point cloud</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap about">
+    <img class="portrait" src="{{ a.avatar | relative_url }}" alt="Portrait of {{ a.name }}" width="192" height="256">
+    <div>
+      <h2 class="section-title"><span class="section-num">01</span> About</h2>
+      <div class="prose">
+        <p>
+          I am a physicist working at the interface between statistical mechanics and biology.
+          I am interested in how simple, local rules give rise to large-scale structure and
+          dynamics &mdash; from epithelial tissues that fold during development, to cells whose
+          gene expression fluctuates collectively, to avalanches in magnets and earthquakes.
+        </p>
+        <p>
+          My approach combines minimal physical models with computational geometry and machine
+          learning, with the aim of extracting quantitative, testable predictions from
+          experimental data.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="section section-alt">
+  <div class="wrap">
+    <h2 class="section-title"><span class="section-num">02</span> Research</h2>
+    <div class="cards">
+      <article class="card">
+        <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 30c8 0 10-14 20-14s12 14 20 14"/><path d="M4 38c8 0 10-14 20-14s12 14 20 14" opacity=".45"/></svg>
+        <h3>Tissue mechanics &amp; morphogenesis</h3>
+        <p>How mechanical constraints, such as the apical extracellular matrix, sculpt epithelial folds during development of the <em>Drosophila</em> wing disc.</p>
+      </article>
+      <article class="card">
+        <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="14" r="4"/><circle cx="34" cy="10" r="4"/><circle cx="24" cy="28" r="4"/><circle cx="10" cy="38" r="4"/><circle cx="38" cy="36" r="4"/><path d="M15 16l6 9M31 13l-5 11M21 31l-8 5M27 30l8 4" opacity=".5"/></svg>
+        <h3>Gene regulation &amp; fluctuations</h3>
+        <p>Reading out the regulatory state of cells from collective, correlated fluctuations in gene expression.</p>
+      </article>
+      <article class="card">
+        <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M3 34h6l3-6 3 14 4-30 4 24 3-8 3 6h5l3-10 3 10h5"/></svg>
+        <h3>Avalanches &amp; crackling noise</h3>
+        <p>Statistics of intermittent dynamics: record processes, earthquake-like events in magnetic films, and aftershock forecasting from GPS ground deformation.</p>
+      </article>
+      <article class="card">
+        <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v10M24 14l-10 10M24 14l10 10M14 24l-6 8M14 24l4 9M34 24l-4 9M34 24l6 8"/><circle cx="24" cy="40" r="3" opacity=".5"/></svg>
+        <h3>Soft &amp; disordered matter</h3>
+        <p>Flow of yield-stress fluids through disordered networks, and the phase behaviour of everyday emulsions &mdash; including cacio e pepe sauce.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title"><span class="section-num">03</span> Recent work</h2>
+      <a class="more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+    </div>
+    <ol class="pub-list">
+      {%- for p in site.data.publications.preprints %}{% include publication.html pub=p %}{% endfor %}
+      {%- for p in site.data.publications.articles limit: 4 %}{% include publication.html pub=p %}{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="section section-alt">
+  <div class="wrap contact">
+    <h2 class="section-title"><span class="section-num">04</span> Contact</h2>
+    <p class="contact-lead">Interested in collaborating or have a question about my work? Get in touch.</p>
+    <div class="contact-links">
+      {%- include links.html %}
+    </div>
+  </div>
+</section>

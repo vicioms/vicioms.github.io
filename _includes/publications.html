@@ -1,0 +1,11 @@
+{%- assign pubs = site.data.publications -%}
+{%- if pubs.preprints and pubs.preprints.size > 0 %}
+<h3 class="pub-group">Preprints</h3>
+<ol class="pub-list">
+  {%- for p in pubs.preprints %}{% include publication.html pub=p %}{% endfor %}
+</ol>
+{%- endif %}
+<h3 class="pub-group">Journal articles</h3>
+<ol class="pub-list">
+  {%- for p in pubs.articles %}{% include publication.html pub=p %}{% endfor %}
+</ol>
